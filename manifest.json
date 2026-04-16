@@ -1,0 +1,11 @@
+{
+  "name": "Mi Plugin",
+  "version": "1.0.0",
+  "description": "Descripcion de tu plugin",
+  "author": "Tu nombre",
+  "logo": "Puzzle",
+  "ui": {
+    "routes": [],
+    "menuItems": []
+  }
+}
